@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Planet Education, bimbingan belajar berbasis Islami dan teknologi di Klaten. Pilih kelas reguler atau privat sesuai kebutuhan siswa.">
+  <title>Planet Education — Bimbingan Belajar di Klaten</title>
+  <link rel="icon" href="/assets/logo.webp">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/main.js"></script>
+</head>
+<body>
+  <a class="skip" href="#utama">Lewati ke konten</a>
+  <header class="site-header">
+    <div class="wrap nav-row">
+      <a class="brand" href="/" aria-label="Planet Education — Beranda">
+        <img src="/assets/logo.webp" width="46" height="46" alt="">
+        <span>Planet Education</span>
+      </a>
+      <button type="button" id="nav-toggle" class="outline menu" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav id="nav" aria-label="Navigasi utama">
+        <a href="#program">Program</a><a href="#metode">Metode Belajar</a><a href="#galeri">Galeri</a><a href="#harga">Biaya</a><a href="#kontak">Kontak</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="outline nav-login" href="/panel">Masuk</a>
+        <a class="button nav-cta" href="#daftar">Daftar Sekarang</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="utama" tabindex="-1">
+    <section class="hero">
+      <div class="wrap hero-layout">
+        <div class="hero-copy">
+          <h1>Bimbingan belajar <span>di Klaten.</span></h1>
+          <p class="lead">Kelas reguler dan privat untuk TK, SD, SMP, dan SMA. Siswa belajar dengan pengajar melalui pendekatan Islami dan dukungan teknologi.</p>
+          <div class="actions">
+            <a class="button" href="#daftar">Daftar Sekarang</a>
+            <a class="outline" href="#program">Lihat Program</a>
+          </div>
+        </div>
+        <figure class="hero-visual">
+          <img src="/assets/gedung.webp" width="1400" height="788" alt="Gedung Planet Education" fetchpriority="high">
+          <figcaption><span>Planet Education</span><span>Klaten Selatan, Jawa Tengah</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="program" class="section wrap">
+      <div class="section-title">
+        <h2>Program belajar</h2>
+        <p>Pilih kelas kelompok, sesi privat, atau kegiatan non-akademik sesuai kebutuhan siswa.</p>
+      </div>
+      <div class="filters" role="group" aria-label="Kategori program">
+        <button type="button" class="chip" data-category="semua" aria-pressed="true">Semua</button>
+        <button type="button" class="chip" data-category="akademik" aria-pressed="false">Akademik</button>
+        <button type="button" class="chip" data-category="non" aria-pressed="false">Non-Akademik</button>
+      </div>
+      <div class="program-list">
+        <article class="program-item" data-program="akademik">
+          <img src="/assets/reguler.webp" alt="Ruang kelas dengan rak buku dan papan tulis" loading="lazy">
+          <div><h3>Kelas reguler</h3><p>Siswa belajar bersama teman sebaya, berdiskusi, dan mengerjakan latihan dengan pendampingan pengajar.</p><a href="#daftar" data-pick="Reguler">Pilih Reguler</a></div>
+        </article>
+        <article class="program-item" data-program="akademik">
+          <img src="/assets/privat.webp" alt="Pengajar mendampingi seorang siswa" loading="lazy" class="focus-low">
+          <div><h3>Kelas privat</h3><p>Sesi satu siswa dengan satu pengajar. Materi dan tempo belajar disesuaikan dengan kebutuhan siswa.</p><a href="#daftar" data-pick="Privat">Pilih Privat</a></div>
+        </article>
+        <article class="program-item" data-program="non">
+          <img src="/assets/usia-dini.webp" alt="Kegiatan belajar bersama pengajar" loading="lazy">
+          <div><h3>Kegiatan non-akademik</h3><p>Pilihan kegiatan meliputi Sempoa, Tahfidz, dan Sanggar Melukis. Tanyakan jenjang dan jadwal yang tersedia kepada admin.</p><a href="#daftar">Tanyakan Program</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="metode" class="section section-muted">
+      <div class="wrap split">
+        <img src="/assets/teknologi.webp" alt="Pengajar mendampingi siswa menggunakan laptop" loading="lazy">
+        <div>
+          <h2>Metode belajar</h2>
+          <p>Pengajar menggunakan materi visual untuk membantu siswa memahami konsep, lalu mendampingi mereka saat mengerjakan latihan.</p>
+          <ul class="facilities"><li>Laptop untuk materi visual</li><li>Papan tulis untuk penjelasan dan latihan</li><li>Buku dan modul belajar</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeri" class="section wrap">
+      <div class="section-title"><h2>Galeri dan prestasi</h2></div>
+      <div class="gallery-grid">
+        <figure>
+          <button type="button" class="photo-button" aria-label="Perbesar foto kegiatan belajar"><img src="/assets/galeri.webp" alt="Siswa memegang modul belajar" loading="lazy"></button>
+          <figcaption>Kegiatan belajar di Planet Education.</figcaption>
+        </figure>
+        <figure>
+          <button type="button" class="photo-button" aria-label="Perbesar foto penghargaan"><img src="/assets/prestasi.webp" alt="Tim Planet Education menerima penghargaan Pemuda Pelopor" loading="lazy"></button>
+          <figcaption>Juara 2 Pemuda Pelopor bidang Pendidikan dan Sosial Masyarakat tingkat Jawa Tengah.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="harga" class="section section-muted">
+      <div class="wrap">
+        <div class="section-title"><h2>Biaya belajar per jenjang</h2><p>Tarif berikut merupakan estimasi. Tanyakan biaya dan ketersediaan kelas kepada admin.</p></div>
+        <div class="table-wrap">
+          <table aria-label="Estimasi biaya belajar">
+            <thead><tr><th scope="col">Jenjang</th><th scope="col">Reguler per bulan</th><th scope="col">Privat per sesi</th></tr></thead>
+            <tbody id="price-rows">
+              <tr><th scope="row">TK</th><td>Rp 150.000 – Rp 250.000</td><td>Rp 50.000 – Rp 75.000</td></tr>
+              <tr><th scope="row">SD</th><td>Rp 200.000 – Rp 350.000</td><td>Rp 60.000 – Rp 100.000</td></tr>
+              <tr><th scope="row">SMP</th><td>Rp 300.000 – Rp 450.000</td><td>Rp 80.000 – Rp 125.000</td></tr>
+              <tr><th scope="row">Umum (SMA)</th><td>Rp 400.000 – Rp 600.000</td><td>Rp 100.000 – Rp 150.000</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="actions"><a class="outline" href="#daftar">Tanyakan Biaya</a></div>
+      </div>
+    </section>
+
+    <section id="daftar" class="section registration">
+      <div class="wrap split">
+        <div><h2>Pendaftaran siswa</h2><p>Isi pilihan kelas untuk menyiapkan pesan WhatsApp. Admin akan membantu memastikan program, jadwal, dan biaya.</p></div>
+        <form id="registration">
+          <label>Nama orang tua atau calon siswa<input name="nama" required maxlength="100" autocomplete="name"></label>
+          <label>Jenjang<select name="jenjang" required><option value="">Pilih jenjang</option><option>TK</option><option>SD</option><option>SMP</option><option>Umum (SMA)</option></select></label>
+          <label>Layanan<select name="layanan" required><option value="">Pilih layanan</option><option>Reguler</option><option>Privat</option></select></label>
+          <label>Program yang diminati<select name="program"><option>Akademik</option><option>Sempoa</option><option>Tahfidz</option><option>Sanggar Melukis</option></select></label>
+          <button class="button" type="submit">Lanjutkan ke WhatsApp</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer id="kontak">
+    <div class="wrap">
+      <div class="footer-grid">
+        <section aria-labelledby="footer-contact">
+          <h2 id="footer-contact">Kontak dan jam operasional</h2>
+          <address id="public-address">Perum Citra Indah Gang 5 J5, Krapyak, Merbung, Kec. Klaten Selatan, Kabupaten Klaten, Jawa Tengah 57424.</address>
+          <p><a id="public-phone" href="https://wa.me/6287875959229">+62 878-7595-9229</a><br><a href="https://wa.me/6285156711369">0851-5671-1369 (Admin/Widya)</a></p>
+          <p>Senin–Jumat 09.00–20.00<br>Sabtu 09.00–17.00<br>Minggu tutup</p>
+        </section>
+        <section aria-labelledby="footer-location">
+          <h2 id="footer-location">Lokasi</h2>
+          <iframe title="Peta lokasi Planet Education di Klaten" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Planet%20Education%20Perum%20Citra%20Indah%20Gang%205%20J5%20Klaten&amp;t=&amp;z=16&amp;ie=UTF8&amp;iwloc=&amp;output=embed"></iframe>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Planet%20Education%20Perum%20Citra%20Indah%20Klaten">Buka Google Maps</a>
+        </section>
+      </div>
+      <div class="footer-bottom">
+        <span>© Planet Education</span>
+        <nav aria-label="Media sosial"><a href="https://www.instagram.com/planeteducation.id/">Instagram</a><a href="https://www.tiktok.com/@planeteducation.id/">TikTok</a><a href="https://www.facebook.com/search/pages/?q=Planet%20Education%20Klaten">Facebook</a></nav>
+        <a href="/panel">Portal Pengguna</a>
+      </div>
+    </div>
+  </footer>
+  <a class="floating" href="https://wa.me/6287875959229" aria-label="Hubungi Planet Education di WhatsApp">WhatsApp</a>
+  <dialog id="gallery-dialog" aria-label="Pratinjau foto galeri"><button type="button" class="outline" aria-label="Tutup foto">Tutup</button><img alt=""></dialog>
+</body>
+</html>

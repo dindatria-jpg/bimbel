@@ -1,0 +1,10 @@
+{
+  "name": "planet-education",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node local.js",
+    "build": "node build.js",
+    "check": "node --check core.js && node --check local.js && node --check worker.js && node --check public/main.js && node --check public/panel.js && node --check v21.js && node --check reports.js"
+  }
+}
